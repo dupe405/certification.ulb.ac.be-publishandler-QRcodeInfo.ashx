@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Fiche - simulation</title>
+  <style>
+    /* Reset simple */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: #ffffff;
+      color: #111;
+      line-height: 1.3;
+      padding: 24px;
+    }
+
+    .card {
+      max-width: 820px;
+      margin: 32px auto;
+      padding: 28px;
+      border-radius: 8px;
+      box-shadow: 0 8px 30px rgba(15,20,30,0.06);
+      background: #fff;
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    .brand-img {
+      margin-top: 20px;
+      border: 0;
+      max-width: 100%;
+      height: auto;
+      display: inline-block;
+    }
+
+    .name {
+      margin-top: 18px;
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+
+    .id-number {
+      margin-top: 6px;
+      font-size: 24px;
+      font-weight: 500;
+      color: #222;
+    }
+
+    .birth {
+      margin-top: 15px;
+      font-size: 18px;
+      color: #333;
+    }
+
+    .pic {
+      margin-top: 20px;
+      border: 0;
+      width: 300px;
+      height: auto;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+      border-radius: 6px;
+      object-fit: cover;
+      box-shadow: 0 6px 18px rgba(10,20,40,0.08);
+    }
+
+    .meta {
+      margin-top: 20px;
+      text-align: center;
+      font-size: 18px;
+    }
+
+    .meta b { display: block; font-size: 18px; margin-top: 6px; }
+
+    /* Responsive tweaks */
+    @media (max-width: 480px) {
+      .name { font-size: 24px; }
+      .id-number { font-size: 18px; }
+      .pic { width: 220px; }
+      .card { padding: 18px; margin: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="center">
+      <!-- Remplacez ulb.jpg par votre propre image (même dossier) -->
+      <img src="logo.jpg" alt="ULB" class="brand-img">
+
+      <div class="name">ZERRADI Akli</div>
+      <div class="id-number">000631550</div>
+      <div class="birth">Né le 10/11/1989 à Sidi Aich (Algérie)</div>
+
+      <!-- Photo encodée en base64 (fournie) -->
+      <img class="pic"
+           <img src="ulb.jpg" alt="UCLouvain logo" class="uclouvain logo">
+
+      
+      <div class="meta">
+        <b>Année académique 2025/2026</b>
+        <b>Master de spécialisation en sciences politiques, orientation relations internationales</b>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
